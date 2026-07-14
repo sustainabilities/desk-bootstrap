@@ -1,0 +1,94 @@
+{
+  "agent_servers": {
+    "OpenCode": {
+      "type": "custom",
+      "command": "/Users/dso/.opencode/bin/opencode",
+      "args": ["acp"],
+      "env": {
+        "PATH": "/Users/dso/.opencode/bin:/usr/local/bin:/usr/bin:/bin:/opt/homebrew/bin"
+      }
+    }
+  },
+  "agent": {
+    "dock": "right",
+    "default_width": 420
+  },
+  "project_panel": {
+    "dock": "left",
+    "default_width": 240
+  },
+  "terminal": {
+    "dock": "bottom",
+    "default_height": 220
+  },
+  "language_models": {
+    "openai_compatible": {
+      "mlxcel": {
+        "api_url": "http://127.0.0.1:8080/v1",
+        "available_models": [
+          {
+            "name": "ornith-35b-4bit",
+            "max_tokens": 131072,
+            "max_output_tokens": 8192
+          },
+          {
+            "name": "gemma-4-12b-it-4bit",
+            "max_tokens": 131072,
+            "max_output_tokens": 8192
+          },
+          {
+            "name": "gemma-4-12B-it-assistant-4bit",
+            "max_tokens": 131072,
+            "max_output_tokens": 8192
+          },
+          {
+            "name": "Qwen3.5-0.8B-4bit",
+            "max_tokens": 32768,
+            "max_output_tokens": 4096
+          }
+        ]
+      },
+
+      "LM Studio": {
+        "api_url": "http://127.0.0.1:1234/v1",
+        "available_models": [
+          {
+            "name": "meta-llama-3-8b-instruct",
+            "max_tokens": 8192,
+            "max_output_tokens": 4096
+          },
+          {
+            "name": "mamba-codestral-7b-v0.1",
+            "max_tokens": 32768,
+            "max_output_tokens": 8192
+          },
+          {
+            "name": "ornith-1.0-9b",
+            "max_tokens": 32768,
+            "max_output_tokens": 8192
+          },
+          {
+            "name": "ornith-1.0-35b-1m",
+            "max_tokens": 1048576,
+            "max_output_tokens": 8192
+          },
+          {
+            "name": "ornith-1.0-35b-mtp-apex",
+            "max_tokens": 1048576,
+            "max_output_tokens": 8192
+          },
+          {
+            "name": "gemma-4-rust-coder",
+            "max_tokens": 8192,
+            "max_output_tokens": 4096
+          },
+          {
+            "name": "deepreinforce-ai_ornith-1.0-9b",
+            "max_tokens": 32768,
+            "max_output_tokens": 8192
+          }
+        ]
+      }
+    }
+  }
+}

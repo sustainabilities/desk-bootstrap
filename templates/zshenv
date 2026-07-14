@@ -1,0 +1,10 @@
+. "$HOME/.cargo/env"
+
+# uv
+export PATH="/Users/dso/.local/bin:$PATH"
+
+. "/Users/dso/.wasmedge/env"
+
+# SafeHarbors API keys — sourced from secure file (chmod 600), never inline secrets
+# After bootstrap: edit ~/.config/shipyard/keys.env with your real keys
+[ -f ~/.config/shipyard/keys.env ] && source ~/.config/shipyard/keys.env

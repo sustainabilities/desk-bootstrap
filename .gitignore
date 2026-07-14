@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+Thumbs.db
+
+# Secrets — never commit actual keys
+*.env
+!*.env.example
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

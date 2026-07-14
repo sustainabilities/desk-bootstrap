@@ -1,0 +1,85 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "mlxcel/ornith-35b-4bit",
+  "provider": {
+    "mlxcel": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "mlxcel · workstation-primary (tunnel :8080) — coding engine",
+      "options": {
+        "apiKey": "mlxcel",
+        "baseURL": "http://127.0.0.1:8080/v1"
+      },
+      "models": {
+        "ornith-35b-4bit": {
+          "name": "Ornith-1.0-35B-4bit — coding DEFAULT (live when server loads Ornith)"
+        },
+        "gemma-4-12b-it-4bit": {
+          "name": "Gemma-4-12B-it-4bit — clean chat / alternate (swap server model)"
+        },
+        "gemma-4-12B-it-assistant-4bit": {
+          "name": "Gemma-4-12B-it-assistant-4bit — MTP draft pair (on disk; load when needed)"
+        },
+        "Qwen3.5-0.8B-4bit": {
+          "name": "Qwen3.5-0.8B-4bit — smoke / tiny (swap server model)"
+        }
+      }
+    },
+    "shipyard": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Shipyard desk facade (optional · daemon :18765 if running)",
+      "options": {
+        "apiKey": "shipyard",
+        "baseURL": "http://127.0.0.1:18765/v1"
+      },
+      "models": {
+        "ornith-35b-4bit": {
+          "name": "Ornith via shipyard facade (only if daemon proxies mlxcel)"
+        }
+      }
+    },
+    "lmstudio": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "LM Studio GGUF bridge only — not coding default",
+      "options": {
+        "apiKey": "lm-studio",
+        "baseURL": "http://127.0.0.1:1234/v1"
+      },
+      "models": {
+        "gemma-4-rust-coder": {
+          "name": "gemma-4-rust-coder (GGUF fallback)"
+        },
+        "mamba-codestral-7b-v0.1": {
+          "name": "mamba-codestral-7b-v0.1"
+        },
+        "meta-llama-3-8b-instruct": {
+          "name": "meta-llama-3-8b-instruct"
+        },
+        "ornith-1.0-9b": {
+          "name": "ornith-1.0-9b"
+        },
+        "ornith-1.0-35b-1m": {
+          "name": "ornith-1.0-35b-1m"
+        },
+        "ornith-1.0-35b-mtp-apex": {
+          "name": "ornith-1.0-35b-mtp-apex"
+        },
+        "deepreinforce-ai_ornith-1.0-9b": {
+          "name": "deepreinforce-ai_ornith-1.0-9b"
+        }
+      }
+    },
+    "exo": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "exo cluster — later (not daily)",
+      "options": {
+        "apiKey": "exo",
+        "baseURL": "http://127.0.0.1:52415/v1"
+      },
+      "models": {
+        "mlx-community/Qwen3-0.6B-4bit": {
+          "name": "Qwen3-0.6B-4bit (exo plumbing only)"
+        }
+      }
+    }
+  }
+}
